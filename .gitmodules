@@ -1,0 +1,6 @@
+[submodule "SystemSW"]
+	path = SystemSW
+	url = https://github.com/RATsynthesizers/SystemSW.git
+[submodule "UtilitySW"]
+	path = UtilitySW
+	url = https://github.com/RATsynthesizers/UtilitySW.git
